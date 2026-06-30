@@ -1,0 +1,30 @@
+canonical_identifier: bkk:krp/KR4j0055/WYG/v1/markers/2
+seq: 2
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4j0055_WYG_002-1a01}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR4j0055_WYG_002-1a02}
+  - {type: 'kr:newline', offset: 26, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl3}
+  - {type: line-break, offset: 26, content: '', id: KR4j0055_WYG_002-1a03}
+  - {type: 'kr:newline', offset: 47, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl4}
+  - {type: line-break, offset: 47, content: '', id: KR4j0055_WYG_002-1a04}
+  - {type: 'kr:newline', offset: 68, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl5}
+  - {type: line-break, offset: 68, content: '', id: KR4j0055_WYG_002-1a05}
+  - {type: 'kr:newline', offset: 83, content: '
+
+      ', id: KR4j0055_WYG_002-bkkkrnewl6}
+  back: []
+hash: sha256:6b45c2e2306b90a780e786aeaa43599b6578dfaf247cd144cf7ebf8800676b5e

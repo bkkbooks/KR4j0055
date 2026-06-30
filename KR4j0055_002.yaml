@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4j0055/krp/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 梅溪詞原跋余幼讀雙雙燕詞便心醉梅溪今讀其全集如醉玉生春栁髮梳月等語則栁昏花暝之句又不足多矣姜白石稱其竒秀清逸有李長吉之韻蓋能融情景於一家㑹句意於兩得豈易及耶湖南毛晉識
+  hash: sha256:f3bbb6cc319c87a042b77c315d88d8e7f721714ed5756040990121bc6916f833
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4j0055_WYG_002-1a, image: WYG1488/WYG1488-0603a.png}
+metadata:
+  title: 梅溪詞
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:48:48.944894'
+  juan_title: 原跋
+  source:
+    repository: kanripo
+    path: KR4j0055/KR4j0055_002.txt
+hash: sha256:95c4f8a6c20d920b75b1d9e493dd18c2a8f46e658e6dd9a14414b65a4bbd17e7

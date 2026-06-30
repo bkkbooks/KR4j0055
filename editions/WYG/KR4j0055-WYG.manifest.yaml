@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR4j0055/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4j0055/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梅溪詞
+  date: '2015-08-25 00:48:48.944894'
+  source:
+    repository: kanripo
+    path: KR4j0055
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0055_000-WYG.yaml, hash: 'sha256:1fedf3631b05a693c076e3c70200eca5bdfe92b2caa8c9687da845fca9faa01d'}
+  - {seq: 1, filename: KR4j0055_001-WYG.yaml, hash: 'sha256:ffb0f509cdfab03dc098aba90891cd825cfabf90a07e787508fad86cda5a5cc6'}
+  - {seq: 2, filename: KR4j0055_002-WYG.yaml, hash: 'sha256:fa8beb0e660bd9e3a551a62d005b509b96c3a5d26f760085de98c437c0614195'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0055_000-WYG.markers.yaml, hash: 'sha256:fa1c63c6e8afe997020b7fc3b0b2f5ddf37109f5577f473abd25835f8e7b9969'}
+  - {seq: 1, role: markers, filename: assets/KR4j0055_001-WYG.markers.yaml, hash: 'sha256:a2b454c52afc954362f5c7da62736ce7bbd8313d09d5dd4c3fa4debb9715a0d2'}
+  - {seq: 2, role: markers, filename: assets/KR4j0055_002-WYG.markers.yaml, hash: 'sha256:6b45c2e2306b90a780e786aeaa43599b6578dfaf247cd144cf7ebf8800676b5e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0055_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 920
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4j0055_WYG_000-5a
+    span:
+    - body
+    - 920
+    - 1426
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0055_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 9342
+  label: 梅溪詞
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4j0055_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 83
+  label: 原跋
+  type: section
+  level: 1
+hash: sha256:9cdcdcc59a4719e458a2f8a6767cb1be0b9abdf8ab1a2dd9bd6a61757d4535f0

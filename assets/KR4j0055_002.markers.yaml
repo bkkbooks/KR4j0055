@@ -1,0 +1,32 @@
+canonical_identifier: bkk:krp/KR4j0055/bkk/v1/markers/2
+seq: 2
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4j0055_WYG_002-1a01}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR4j0055_WYG_002-1a02}
+  - {type: substitution, offset: 6, original: 㓜, replacement: 幼, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3108}}
+  - {type: 'kr:newline', offset: 26, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl3}
+  - {type: line-break, offset: 26, content: '', id: KR4j0055_WYG_002-1a03}
+  - {type: substitution, offset: 28, original: 髪, replacement: 髮, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4450}}
+  - {type: 'kr:newline', offset: 47, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl4}
+  - {type: line-break, offset: 47, content: '', id: KR4j0055_WYG_002-1a04}
+  - {type: 'kr:newline', offset: 68, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl5}
+  - {type: line-break, offset: 68, content: '', id: KR4j0055_WYG_002-1a05}
+  - {type: 'kr:newline', offset: 83, content: '
+
+      ', id: KR4j0055_krp_002-bkkkrnewl6}
+  back: []
+hash: sha256:e317604d20c8cf242ccc298adeb5a69bd5b4c6dcd934b53e203850640a145526
