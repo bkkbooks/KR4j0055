@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 梅溪詞原跋余㓜讀雙雙燕詞便心醉梅溪今讀其全集如醉玉生春栁髪梳月等語則栁昏花暝之句又不足多矣姜白石稱其竒秀清逸有李長吉之韻蓋能融情景於一家㑹句意於兩得豈易及耶湖南毛晉識
-  hash: sha256:5fa0d282a951788d68e09dd5dec3bb48026318db58de56c8736fa2845ee909bc
+  text: 梅溪詞原跋余幼讀雙雙燕詞便心醉梅溪今讀其全集如醉玉生春栁髮梳月等語則栁昏花暝之句又不足多矣薑白石稱其竒秀清逸有李長吉之韻蓋能融情景於一家會句意於兩得豈易及耶湖南毛晉識
+  hash: sha256:25a5ec93252c9642721af4f160546323c8181407da686cbd3e5bb6395df93f9e
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4j0055_WYG_002-1a, image: WYG1488/WYG1488-0603a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4j0055/KR4j0055_002.txt
-hash: sha256:bf6e7d5f412436c029136b690da8373d808cf25780fd59d616a3b490fe3ec864
+hash: sha256:6368ff8c9b63d25c41a3b5aa841a74180b789793b4e36393a6b915eb5acf1316

@@ -11,10 +11,13 @@ markers:
 
       ', id: KR4j0055_krp_002-bkkkrnewl2}
   - {type: line-break, offset: 5, content: '', id: KR4j0055_WYG_002-1a02}
+  - {type: substitution, offset: 6, original: 㓜, replacement: 幼, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19391}}
   - {type: 'kr:newline', offset: 26, content: '
 
       ', id: KR4j0055_krp_002-bkkkrnewl3}
   - {type: line-break, offset: 26, content: '', id: KR4j0055_WYG_002-1a03}
+  - {type: substitution, offset: 28, original: 髪, replacement: 髮, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20730}}
+  - {type: substitution, offset: 45, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: 'kr:newline', offset: 47, content: '
 
       ', id: KR4j0055_krp_002-bkkkrnewl4}
@@ -23,8 +26,9 @@ markers:
 
       ', id: KR4j0055_krp_002-bkkkrnewl5}
   - {type: line-break, offset: 68, content: '', id: KR4j0055_WYG_002-1a05}
+  - {type: substitution, offset: 68, original: 㑹, replacement: 會, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0002}}
   - {type: 'kr:newline', offset: 83, content: '
 
       ', id: KR4j0055_krp_002-bkkkrnewl6}
   back: []
-hash: sha256:5fe534ab8d0e3b6d1a6c7f181ba902f6333e5df49393e1de6044eae2a5522635
+hash: sha256:36ae12ac21749a22388bd68fd92921b833b721920452547902df0a44ab1733ea
